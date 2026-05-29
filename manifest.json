@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Prod Page Identifier",
+  "version": "1.0.0",
+  "description": "Shows a red danger box on pages whose URL matches your prod links.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Prod Page Identifier"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font: 13px Arial, sans-serif; width: 300px; margin: 0; padding: 12px; }
+    h1 { font-size: 14px; margin: 0 0 10px; }
+    label { display: block; font-weight: bold; margin: 10px 0 4px; }
+    .row { display: flex; gap: 6px; margin-bottom: 6px; }
+    .row input { flex: 1; padding: 5px; }
+    .row button {
+      border: none; background: #d32f2f; color: #fff;
+      border-radius: 4px; padding: 0 9px; cursor: pointer;
+    }
+    ul { list-style: none; margin: 4px 0; padding: 0; }
+    li {
+      display: flex; align-items: center; justify-content: space-between;
+      background: #f3f3f3; border-radius: 4px; padding: 5px 8px; margin-bottom: 4px;
+      word-break: break-all;
+    }
+    li button {
+      border: none; background: transparent; color: #d32f2f;
+      cursor: pointer; font-size: 15px; margin-left: 6px;
+    }
+    select { width: 100%; padding: 5px; }
+    .empty { color: #888; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>Prod Page Identifier</h1>
+
+  <label>Add prod link (URL or part of it)</label>
+  <div class="row">
+    <input id="newLink" type="text" placeholder="e.g. prod.example.com" />
+    <button id="addBtn">Add</button>
+  </div>
+
+  <ul id="linkList"></ul>
+
+  <label for="mode">Warning style</label>
+  <select id="mode">
+    <option value="box">Danger box</option>
+    <option value="overlay">Red overlay (whole page tinted)</option>
+  </select>
+
+  <div id="cornerRow">
+    <label for="corner">Danger box position</label>
+    <select id="corner">
+      <option value="top-left">Top left</option>
+      <option value="top-center">Top center</option>
+      <option value="top-right">Top right</option>
+      <option value="bottom-left">Bottom left</option>
+      <option value="bottom-center">Bottom center</option>
+      <option value="bottom-right">Bottom right</option>
+    </select>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
